@@ -3,8 +3,8 @@ Version: 1.0.0
 Architecture: amd64
 Maintainer: PortalTeam Studios <noreply@portalteam.invalid>
 Filename: pool/main/f/fengus/fengus_1.0.0_amd64.deb
-Size: 94382494
-SHA256: 3fab6480dffe50b34646cd9ba2e67e5f99e5d7cf38296b982ef9c33a24370ddd
+Size: 94397102
+SHA256: a0c983c3a28431331b5aa895abd4dbc0ae89a7c6a22e56919e81324ef690972d
 Section: games
 Priority: optional
 Description: Fengus client launcher with automatic updates
