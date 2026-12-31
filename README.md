@@ -9,6 +9,7 @@ Release artifacts and update feed for the Fengus client (Windows, Linux, Android
 - `docs/` — GitHub Pages content (`https://portalteam-studios.github.io/client-update/`):
   - `apt/` — APT repository (stable/main, amd64)
   - `rpm/` — DNF/YUM repository (x86_64)
+- `LICENSE` — Fengus proprietary license notice (also installed by AUR package)
 - `aur/PKGBUILD`, `aur/.SRCINFO` — AUR package `fengus`
 - `flake.nix`, `packaging/nix/` — Nix flake + NixOS module
 - `packaging/linux/` — AppImage wrapper helpers and desktop entry

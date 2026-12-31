@@ -64,6 +64,7 @@ def main():
     shutil.copy(os.path.join(repo, 'packaging/linux/fengus-wrapper.sh'), os.path.join(aur, 'fengus-wrapper.sh'))
     shutil.copy(os.path.join(repo, 'packaging/linux/fengus.desktop'), os.path.join(aur, 'fengus.desktop'))
     shutil.copy(os.path.join(repo, 'packaging/linux/icon.png'), os.path.join(aur, 'fengus.png'))
+    shutil.copy(os.path.join(repo, 'LICENSE'), os.path.join(aur, 'LICENSE'))
     apkimg = os.path.join(dist, 'Fengus-Linux-x86_64.AppImage')
     wrapper = os.path.join(aur, 'fengus-wrapper.sh')
     pkgsrc = [
@@ -71,6 +72,7 @@ def main():
         ('fengus-wrapper.sh', None),
         ('fengus.desktop', None),
         ('fengus.png', None),
+        ('LICENSE', None),
     ]
     pkgbuild = f'''pkgname=fengus
 pkgver={ver}
@@ -87,17 +89,20 @@ options=('!strip')
 source=('Fengus-Linux-x86_64.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v${{pkgver}}/Fengus-Linux-x86_64.AppImage'
         'fengus-wrapper.sh'
         'fengus.desktop'
-        'fengus.png')
+        'fengus.png'
+        'LICENSE')
 sha256sums=('{sha256_file(apkimg)}'
             '{sha256_file(wrapper)}'
             '{sha256_file(os.path.join(aur, "fengus.desktop"))}'
-            '{sha256_file(os.path.join(aur, "fengus.png"))}')
+            '{sha256_file(os.path.join(aur, "fengus.png"))}'
+            '{sha256_file(os.path.join(aur, "LICENSE"))}')
 
 package() {{
   install -Dm755 "$srcdir/Fengus-Linux-x86_64.AppImage" "$pkgdir/opt/fengus/game.AppImage"
   install -Dm755 "$srcdir/fengus-wrapper.sh" "$pkgdir/usr/bin/fengus"
   install -Dm644 "$srcdir/fengus.desktop" "$pkgdir/usr/share/applications/com.portalteam.fengus.launcher.desktop"
   install -Dm644 "$srcdir/fengus.png" "$pkgdir/usr/share/icons/hicolor/256x256/apps/fengus.png"
+  install -Dm644 "$srcdir/LICENSE" "$pkgdir/usr/share/licenses/fengus/LICENSE"
 }}
 '''
     with open(os.path.join(aur, 'PKGBUILD'), 'w') as f:
@@ -118,10 +123,12 @@ package() {{
 \tsource = fengus-wrapper.sh
 \tsource = fengus.desktop
 \tsource = fengus.png
+\tsource = LICENSE
 \tsha256sums = {sha256_file(apkimg)}
 \tsha256sums = {sha256_file(wrapper)}
 \tsha256sums = {sha256_file(os.path.join(aur, "fengus.desktop"))}
 \tsha256sums = {sha256_file(os.path.join(aur, "fengus.png"))}
+\tsha256sums = {sha256_file(os.path.join(aur, "LICENSE"))}
 
 pkgname = fengus
 '''
