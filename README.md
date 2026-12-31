@@ -72,7 +72,7 @@ platform with progress shown in the UI, verify SHA-256, install and restart.
 APT (`/etc/apt/sources.list.d/fengus.list`):
 
 ```
-deb [trusted=yes] https://portalteam-studios.github.io/client-update/apt stable main
+deb [trusted=yes] https://raw.githubusercontent.com/PortalTeam-Studios/client-update/main/docs/apt stable main
 ```
 
 DNF/YUM (`/etc/yum.repos.d/fengus.repo`):
@@ -80,7 +80,7 @@ DNF/YUM (`/etc/yum.repos.d/fengus.repo`):
 ```
 [fengus]
 name=Fengus
-baseurl=https://portalteam-studios.github.io/client-update/rpm/$basearch
+baseurl=https://raw.githubusercontent.com/PortalTeam-Studios/client-update/main/docs/rpm/$basearch
 enabled=1
 gpgcheck=0
 ```
