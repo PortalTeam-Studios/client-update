@@ -66,9 +66,10 @@ def main():
     shutil.copy(os.path.join(repo, 'packaging/linux/icon.png'), os.path.join(aur, 'fengus.png'))
     shutil.copy(os.path.join(repo, 'LICENSE'), os.path.join(aur, 'LICENSE'))
     apkimg = os.path.join(dist, 'Fengus-Linux-x86_64.AppImage')
+    appimg_local = f'Fengus-Linux-{ver}-x86_64.AppImage'
     wrapper = os.path.join(aur, 'fengus-wrapper.sh')
     pkgsrc = [
-        ('Fengus-Linux-x86_64.AppImage', REL_URL.format(ver=ver) + '/Fengus-Linux-x86_64.AppImage'),
+        (appimg_local, REL_URL.format(ver=ver) + '/Fengus-Linux-x86_64.AppImage'),
         ('fengus-wrapper.sh', None),
         ('fengus.desktop', None),
         ('fengus.png', None),
@@ -84,9 +85,9 @@ license=('custom:Proprietary')
 depends=('fuse2')
 provides=('fengus')
 conflicts=('fengus')
-noextract=('Fengus-Linux-x86_64.AppImage')
+noextract=('{appimg_local}')
 options=('!strip')
-source=('Fengus-Linux-x86_64.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v{ver}/Fengus-Linux-x86_64.AppImage'
+source=('{appimg_local}::https://github.com/PortalTeam-Studios/client-update/releases/download/v{ver}/Fengus-Linux-x86_64.AppImage'
         'fengus-wrapper.sh'
         'fengus.desktop'
         'fengus.png'
@@ -98,7 +99,7 @@ sha256sums=('{sha256_file(apkimg)}'
             '{sha256_file(os.path.join(aur, "LICENSE"))}')
 
 package() {{
-  install -Dm755 "$srcdir/Fengus-Linux-x86_64.AppImage" "$pkgdir/opt/fengus/game.AppImage"
+  install -Dm755 "$srcdir/{appimg_local}" "$pkgdir/opt/fengus/game.AppImage"
   install -Dm755 "$srcdir/fengus-wrapper.sh" "$pkgdir/usr/bin/fengus"
   install -Dm644 "$srcdir/fengus.desktop" "$pkgdir/usr/share/applications/com.portalteam.fengus.launcher.desktop"
   install -Dm644 "$srcdir/fengus.png" "$pkgdir/usr/share/icons/hicolor/256x256/apps/fengus.png"
@@ -118,8 +119,8 @@ package() {{
 \tconflicts = fengus
 \tdepends = fuse2
 \toptions = !strip
-\tnoextract = Fengus-Linux-x86_64.AppImage
-\tsource = Fengus-Linux-x86_64.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v{ver}/Fengus-Linux-x86_64.AppImage
+\tnoextract = {appimg_local}
+\tsource = {appimg_local}::https://github.com/PortalTeam-Studios/client-update/releases/download/v{ver}/Fengus-Linux-x86_64.AppImage
 \tsource = fengus-wrapper.sh
 \tsource = fengus.desktop
 \tsource = fengus.png
