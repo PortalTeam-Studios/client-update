@@ -12,20 +12,20 @@
     "appimage": {
       "file": "Fengus-Linux-x86_64.AppImage",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Linux-x86_64.AppImage",
-      "sha256": "79ea48bdb9983b68d85e332329d0845533f2dd9000710f47ac222420d43b69f9",
+      "sha256": "36446ce348fcba2941e6d9ff908ad0dde2c62c2cfc2bd0c66c7b3089dfe3d603",
       "size": 96094712
     },
     "deb": {
       "file": "Fengus-Debian-Ubuntu-x86_64.deb",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Debian-Ubuntu-x86_64.deb",
-      "sha256": "39bb54d7b44a04487c70e1ea5223c0c3f2a9840e82a5fc1ad9d98417616cac00",
-      "size": 94168822
+      "sha256": "a9e0a886da0d8674a1c5760b13e16861fdfa1e757d0d6fd61cc4a282df90db15",
+      "size": 94169240
     },
     "rpm": {
       "file": "Fengus-Fedora-RHEL-x86_64.rpm",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Fedora-RHEL-x86_64.rpm",
-      "sha256": "16c46e87b6b0dcc20d25055f090dca3e49db36d91f427d6e4da8d5d87a1c2454",
-      "size": 94157375
+      "sha256": "4de3cb64486d563c14c6d41b3cb674248b6038f40b743c20a70f463524f79690",
+      "size": 94157828
     },
     "apk": {
       "file": "Fengus-Android.apk",
