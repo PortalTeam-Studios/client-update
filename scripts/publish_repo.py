@@ -86,7 +86,7 @@ provides=('fengus')
 conflicts=('fengus')
 noextract=('Fengus-Linux-x86_64.AppImage')
 options=('!strip')
-source=('Fengus-Linux-x86_64.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v${{pkgver}}/Fengus-Linux-x86_64.AppImage'
+source=('Fengus-Linux-x86_64.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v{ver}/Fengus-Linux-x86_64.AppImage'
         'fengus-wrapper.sh'
         'fengus.desktop'
         'fengus.png'
