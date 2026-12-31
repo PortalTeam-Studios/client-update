@@ -15,7 +15,8 @@
             hash = rel.appimageHash;
           };
           wrapped = pkgs.appimageTools.wrapType2 {
-            name = "fengus-appimage";
+            pname = "fengus-appimage";
+            version = rel.version;
             src = appimage;
           };
           launcher = pkgs.writeShellApplication {
