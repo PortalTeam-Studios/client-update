@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repomd xmlns="http://linux.duke.edu/metadata/repo">
+<data type="primary"><checksum type="sha256">d6941f33c4b3dc49a47e4c6aca114d73f818e14e1b5ffc71b994637a89ee0122</checksum><location href="repodata/primary.xml.gz"/><size>623</size></data>
+<data type="filelists"><checksum type="sha256">3fceb17135d2fca0ab2eaa9d4c515bf2318c289592783037ad9adaa9e60f93b7</checksum><location href="repodata/filelists.xml.gz"/><size>139</size></data>
+<data type="other"><checksum type="sha256">d8620f2f1af064c2dd9d5f1a1949f541296b7548319785dfaca0b3eb3c25f346</checksum><location href="repodata/other.xml.gz"/><size>134</size></data>
+</repomd>

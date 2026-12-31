@@ -1,0 +1,12 @@
+Origin: Fengus
+Label: Fengus
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Date: Thu, 31 Dec 2026 14:26:40 UTC
+ 34eda078d8f4a45d8f450f279a84f67b 398 main/binary-amd64/Packages
+ 9e79d925966fb18a7a06145bb454c8d2 314 main/binary-amd64/Packages.gz
+SHA256:
+ 9f0a7ed28fb5a833cc4f9b71bc29455e4b207484c73cd8852ac0b230b7f17b0c 398 main/binary-amd64/Packages
+ e2cb3e268b45512d31678e29e658761889508c4ed6d718cfdb04e3d6c7eb4d45 314 main/binary-amd64/Packages.gz
