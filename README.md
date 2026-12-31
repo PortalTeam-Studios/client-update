@@ -16,7 +16,7 @@ yay -S fengus
 ### Debian / Ubuntu
 
 ```bash
-echo 'deb [trusted=yes] https://raw.githubusercontent.com/PortalTeam-Studios/client-update/refs/heads/main/docs/apt stable main' | sudo tee /etc/apt/sources.list.d/fengus.list
+echo 'deb [trusted=yes] https://miav.uk/apt stable main' | sudo tee /etc/apt/sources.list.d/fengus.list
 sudo apt update && sudo apt install fengus
 ```
 
@@ -28,7 +28,7 @@ Or install the `.deb` directly: `sudo apt install ./Fengus-Debian-Ubuntu-x86_64.
 sudo tee /etc/yum.repos.d/fengus.repo >/dev/null <<'EOF'
 [fengus]
 name=Fengus
-baseurl=https://raw.githubusercontent.com/PortalTeam-Studios/client-update/refs/heads/main/docs/rpm
+baseurl=https://miav.uk/rpm
 enabled=1
 gpgcheck=0
 EOF

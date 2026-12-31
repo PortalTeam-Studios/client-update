@@ -6,32 +6,32 @@
     "windows": {
       "file": "Fengus-Windows-x86-Setup.exe",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.1/Fengus-Windows-x86-Setup.exe",
-      "sha256": "10a69afa237d8cfa3d7d4f71bbfd86628d0360abcce6123d73a98e12bb73cf46",
-      "size": 56258431
+      "sha256": "4a1f2d9d94a0ee12e6e59fcaa7711a81cd55027e1197e7b3b41565f4e90b297a",
+      "size": 56537008
     },
     "appimage": {
       "file": "Fengus-Linux-x86_64.AppImage",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.1/Fengus-Linux-x86_64.AppImage",
-      "sha256": "d0f814e6b289432cd47ed1db5b75c491d072cdf30283679bf8ae43f5964af279",
-      "size": 96094712
+      "sha256": "ad9dd1cdcfab5a0aeecb4c1f62b2c08f8095f671668b224638bd083040c27fb3",
+      "size": 174840312
     },
     "deb": {
       "file": "Fengus-Debian-Ubuntu-x86_64.deb",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.1/Fengus-Debian-Ubuntu-x86_64.deb",
-      "sha256": "168bd41483e2812c1bfefa5b24bbc34d176bb8ae8a8fbf85677f02f9976dafe8",
-      "size": 94168970
+      "sha256": "c992318dbff652969e2ad138ccb921da3175e9a9c4a8aec08f46f6e76b8b4acc",
+      "size": 171989048
     },
     "rpm": {
       "file": "Fengus-Fedora-RHEL-x86_64.rpm",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.1/Fengus-Fedora-RHEL-x86_64.rpm",
-      "sha256": "880679a7ec830d7b9c3e27331376e36598673a2d2de2c09bc31b0946022037cf",
-      "size": 94157991
+      "sha256": "a728211da14584156315bbe26a65999eb5caf377f2e4475e5e5f5a5ac156ff71",
+      "size": 172015158
     },
     "apk": {
       "file": "Fengus-Android.apk",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.1/Fengus-Android.apk",
-      "sha256": "61c2272c05a1caa8421313f7f52fc11c618f4591ebf9be5c11457940650cbd2d",
-      "size": 60847564
+      "sha256": "ffab4dc4439035d208802b6c47e51ac150c63e59e7e912add000e211da615523",
+      "size": 60844741
     }
   }
 }
