@@ -2,7 +2,7 @@
 import argparse, base64, gzip, hashlib, json, os, shutil, subprocess, sys, time
 
 REPO_URL = "https://github.com/PortalTeam-Studios/client-update"
-RAW_URL = "https://raw.githubusercontent.com/PortalTeam-Studios/client-update/main"
+RAW_URL = "https://raw.githubusercontent.com/PortalTeam-Studios/client-update/refs/heads/main"
 REL_URL = REPO_URL + "/releases/download/v{ver}"
 
 def sha256_file(p):

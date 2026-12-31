@@ -35,7 +35,7 @@
             runtimeInputs = [ pkgs.curl pkgs.jq pkgs.coreutils ];
             text = ''
               set -euo pipefail
-              URL="https://raw.githubusercontent.com/PortalTeam-Studios/client-update/main/latest.json"
+              URL="https://raw.githubusercontent.com/PortalTeam-Studios/client-update/refs/heads/main/latest.json"
               JSON="$(curl -fsSL "$URL")"
               APPURL="$(printf '%s' "$JSON" | jq -r '.assets.appimage.url // empty')"
               SHA="$(printf '%s' "$JSON" | jq -r '.assets.appimage.sha256 // empty')"

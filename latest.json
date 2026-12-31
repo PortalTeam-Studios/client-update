@@ -6,32 +6,32 @@
     "windows": {
       "file": "game.exe",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.exe",
-      "sha256": "e57c9e0f6c72842b441da2cd911ab89fa729d16b8c06c6044e62f9471fa165ed",
+      "sha256": "fe6b2f70aa45ec32b03f196f38170ae2ba858348371d42fb11161449922e9551",
       "size": 2368000
     },
     "appimage": {
       "file": "game.AppImage",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.AppImage",
-      "sha256": "ef2c2a0a859c5f9c4cfb90f9070c920937b44d91e76695cefde7dd329e8352a7",
+      "sha256": "37219e4c12dba4b045ddf57e528772e2600cf3d0843cea399fa7ddfdf1e6fad9",
       "size": 48675320
     },
     "deb": {
       "file": "game.deb",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.deb",
-      "sha256": "62ee18d3155c97f4d9119efd72ce1849a2aa18cf4c75839531262811499c2332",
-      "size": 47728654
+      "sha256": "00f96aff8b573a5691602a16f74b9484e1c9746b95c86e631f915e9bfa2327ef",
+      "size": 47725318
     },
     "rpm": {
       "file": "game.rpm",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.rpm",
-      "sha256": "b236bc6acba3ee69527fdde30179f47298270c6c33acdb77f56587d3679ff3ab",
-      "size": 47817504
+      "sha256": "5307a795fa25d89bf601973dc7ad19427bf294c00316222adc2f22a6126ac8e5",
+      "size": 47817779
     },
     "apk": {
       "file": "game.apk",
       "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.apk",
-      "sha256": "8718e40508435fbedbb1612136584d9ab6fc54adc86a31f27c33cce9e31c2dd0",
-      "size": 67289774
+      "sha256": "442211afa48211ae5654287057f9726bfdd08fce159a098bfd2a53f621b592e2",
+      "size": 67289833
     }
   }
 }
