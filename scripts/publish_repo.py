@@ -72,7 +72,7 @@ def main():
         ('fengus.desktop', None),
         ('fengus.png', None),
     ]
-    pkgbuild = f'''pkgname=fengus-client-bin
+    pkgbuild = f'''pkgname=fengus
 pkgver={ver}
 pkgrel=1
 pkgdesc="Fengus client launcher with automatic updates"
@@ -102,7 +102,7 @@ package() {{
 '''
     with open(os.path.join(aur, 'PKGBUILD'), 'w') as f:
         f.write(pkgbuild)
-    srcinfo = f'''pkgbase = fengus-client-bin
+    srcinfo = f'''pkgbase = fengus
 \tpkgdesc = Fengus client launcher with automatic updates
 \tpkgver = {ver}
 \tpkgrel = 1
@@ -123,7 +123,7 @@ package() {{
 \tsha256sums = {sha256_file(os.path.join(aur, "fengus.desktop"))}
 \tsha256sums = {sha256_file(os.path.join(aur, "fengus.png"))}
 
-pkgname = fengus-client-bin
+pkgname = fengus
 '''
     with open(os.path.join(aur, '.SRCINFO'), 'w') as f:
         f.write(srcinfo)

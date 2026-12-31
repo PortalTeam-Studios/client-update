@@ -1,4 +1,4 @@
-pkgname=fengus-client-bin
+pkgname=fengus
 pkgver=1.0.0
 pkgrel=1
 pkgdesc="Fengus client launcher with automatic updates"
