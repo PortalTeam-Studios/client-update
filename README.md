@@ -21,20 +21,14 @@ Every release tag `v<version>` on GitHub Releases carries:
 
 | asset | platform |
 |---|---|
-| `game.exe` | Windows launcher (single exe, release build) |
-| `game.AppImage` | Linux game-less AppImage |
-| `game.deb` | Debian/Ubuntu package |
-| `game.rpm` | Fedora/RHEL package |
-| `game.apk` | Android release APK |
+| `Fengus-Windows-x86-Setup.exe` | Windows x86 installer (launcher + game files) |
+| `Fengus-Linux-x86_64.AppImage` | Linux x86_64 AppImage |
+| `Fengus-Debian-Ubuntu-x86_64.deb` | Debian/Ubuntu x86_64 package |
+| `Fengus-Fedora-RHEL-x86_64.rpm` | Fedora/RHEL x86_64 package |
+| `Fengus-Android.apk` | Android release APK |
 
-Game files (Minecraft PE 0.15.10 assets and `libminecraftpe.so`) are intentionally
-not shipped. The client starts, shows "Game files missing", and works as soon as the
-game files are placed in the expected location:
-
-- Linux: `~/.local/share/mcpelauncher/gamedir/` (`lib/x86/libminecraftpe.so`, `assets/`)
-  or `$FENGUS_GAME_DIR`.
-- Windows: `gamedir/` (`lib\x86\libminecraftpe.so`, `assets\`) and `fengus-host.exe`
-  next to `game.exe`.
+Full release packages include the game files (`gamedir`). The launcher also supports
+a game-less layout and shows "Game files missing" until `gamedir` is supplied.
 
 ## Auto update
 
@@ -45,11 +39,11 @@ game files are placed in the expected location:
   "version": "1.0.22",
   "androidVersionCode": 100022,
   "assets": {
-    "windows":  {"file": "game.exe",      "url": "...", "sha256": "...", "size": 0},
-    "appimage": {"file": "game.AppImage", "url": "...", "sha256": "...", "size": 0},
-    "deb":      {"file": "game.deb",      "url": "...", "sha256": "...", "size": 0},
-    "rpm":      {"file": "game.rpm",      "url": "...", "sha256": "...", "size": 0},
-    "apk":      {"file": "game.apk",      "url": "...", "sha256": "...", "size": 0}
+    "windows":  {"file": "Fengus-Windows-x86-Setup.exe", "url": "...", "sha256": "...", "size": 0},
+    "appimage": {"file": "Fengus-Linux-x86_64.AppImage", "url": "...", "sha256": "...", "size": 0},
+    "deb":      {"file": "Fengus-Debian-Ubuntu-x86_64.deb", "url": "...", "sha256": "...", "size": 0},
+    "rpm":      {"file": "Fengus-Fedora-RHEL-x86_64.rpm", "url": "...", "sha256": "...", "size": 0},
+    "apk":      {"file": "Fengus-Android.apk", "url": "...", "sha256": "...", "size": 0}
   }
 }
 ```
@@ -59,8 +53,10 @@ Clients fetch
 (or `FENGUS_UPDATE_URL` override), compare versions, download the asset for their
 platform with progress shown in the UI, verify SHA-256, install and restart.
 
-- Windows: downloads `game.exe`, starts it with `--fengus-apply-update <pid> <path>`,
-  the helper waits for exit, replaces the running launcher, starts the new one.
+- Windows: downloads the setup installer, copies the running launcher to
+  `update/update-helper.exe`, and runs it with
+  `--fengus-apply-update <pid> <path> --installer <setup.exe>`; the helper waits for
+  the old process to exit, runs `setup.exe /S /D=<dir>`, then starts the new app.
 - Linux: downloads `game.AppImage`; replaces `$APPIMAGE` when writable, otherwise
   `~/.local/share/fengus/app/game.AppImage`, then `execv`s it. `.deb`, `.rpm`, AUR and
   Nix wrappers prefer the managed user AppImage over the installed copy.
