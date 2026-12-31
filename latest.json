@@ -1,37 +1,37 @@
 {
-  "version": "1.0.22",
-  "androidVersionCode": 100022,
+  "version": "1.0.0",
+  "androidVersionCode": 100000,
   "released": "2026-12-31",
   "assets": {
     "windows": {
       "file": "game.exe",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.exe",
-      "sha256": "fe6b2f70aa45ec32b03f196f38170ae2ba858348371d42fb11161449922e9551",
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.exe",
+      "sha256": "2a7f2db2883f21beaf0f72203ca7ab6a678a8346bdcf1d4a4057527dc9e69818",
       "size": 2368000
     },
     "appimage": {
       "file": "game.AppImage",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.AppImage",
-      "sha256": "37219e4c12dba4b045ddf57e528772e2600cf3d0843cea399fa7ddfdf1e6fad9",
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.AppImage",
+      "sha256": "37d4b71576079cd8e02adb6e9e92061a1520d6d69d730b80b94918c5904d56b4",
       "size": 48675320
     },
     "deb": {
       "file": "game.deb",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.deb",
-      "sha256": "00f96aff8b573a5691602a16f74b9484e1c9746b95c86e631f915e9bfa2327ef",
-      "size": 47725318
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.deb",
+      "sha256": "c2cdc39d23fe91b6e182f4206098bd4bd1674d8ff1eaa2da7e5bee9295bea4ca",
+      "size": 47724700
     },
     "rpm": {
       "file": "game.rpm",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.rpm",
-      "sha256": "5307a795fa25d89bf601973dc7ad19427bf294c00316222adc2f22a6126ac8e5",
-      "size": 47817779
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.rpm",
+      "sha256": "8c52ad5cddfa9d8b0cfc5e43ed36a88ad02bee9c6c99acd724465f14fc5675e3",
+      "size": 47817815
     },
     "apk": {
       "file": "game.apk",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.22/game.apk",
-      "sha256": "442211afa48211ae5654287057f9726bfdd08fce159a098bfd2a53f621b592e2",
-      "size": 67289833
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.apk",
+      "sha256": "bc1da113ecbf19d27fc83dfab76ec7cf65ad1e1e0e20e47f65563fffdd79e0b4",
+      "size": 67289840
     }
   }
 }
