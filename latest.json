@@ -4,32 +4,32 @@
   "released": "2026-12-31",
   "assets": {
     "windows": {
-      "file": "game.exe",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.exe",
-      "sha256": "2a7f2db2883f21beaf0f72203ca7ab6a678a8346bdcf1d4a4057527dc9e69818",
-      "size": 2368000
+      "file": "Fengus-Windows-x86-Setup.exe",
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Windows-x86-Setup.exe",
+      "sha256": "2e793d991b9c34e9bbfe7bf8dbd68051c42432df9824ede66612542df584358b",
+      "size": 59263487
     },
     "appimage": {
-      "file": "game.AppImage",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.AppImage",
-      "sha256": "37d4b71576079cd8e02adb6e9e92061a1520d6d69d730b80b94918c5904d56b4",
-      "size": 48675320
+      "file": "Fengus-Linux-x86_64.AppImage",
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Linux-x86_64.AppImage",
+      "sha256": "ecfda62f2082e34251ba08f1c7dbc2cfc8d3282600f89c3d034e1d9a4ea56a63",
+      "size": 95119864
     },
     "deb": {
-      "file": "game.deb",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.deb",
-      "sha256": "c2cdc39d23fe91b6e182f4206098bd4bd1674d8ff1eaa2da7e5bee9295bea4ca",
-      "size": 47724700
+      "file": "Fengus-Debian-Ubuntu-x86_64.deb",
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Debian-Ubuntu-x86_64.deb",
+      "sha256": "5e0d48cf465dd9b4a74b58f0d0ad8b76a59c694dbc0ab6507aff1579d131f765",
+      "size": 93543446
     },
     "rpm": {
-      "file": "game.rpm",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.rpm",
-      "sha256": "8c52ad5cddfa9d8b0cfc5e43ed36a88ad02bee9c6c99acd724465f14fc5675e3",
-      "size": 47817815
+      "file": "Fengus-Fedora-RHEL-x86_64.rpm",
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Fedora-RHEL-x86_64.rpm",
+      "sha256": "691fda5600d2f3ec7fda3a473a4c734136bfbf47443080ee752d10b2d135951b",
+      "size": 93534116
     },
     "apk": {
-      "file": "game.apk",
-      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/game.apk",
+      "file": "Fengus-Android.apk",
+      "url": "https://github.com/PortalTeam-Studios/client-update/releases/download/v1.0.0/Fengus-Android.apk",
       "sha256": "bc1da113ecbf19d27fc83dfab76ec7cf65ad1e1e0e20e47f65563fffdd79e0b4",
       "size": 67289840
     }

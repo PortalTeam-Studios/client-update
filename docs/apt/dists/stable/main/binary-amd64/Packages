@@ -2,9 +2,9 @@ Package: fengus
 Version: 1.0.0
 Architecture: amd64
 Maintainer: PortalTeam Studios <noreply@portalteam.invalid>
-Filename: pool/main/f/fengus/game_1.0.0_amd64.deb
-Size: 47724700
-SHA256: c2cdc39d23fe91b6e182f4206098bd4bd1674d8ff1eaa2da7e5bee9295bea4ca
+Filename: pool/main/f/fengus/fengus_1.0.0_amd64.deb
+Size: 93543446
+SHA256: 5e0d48cf465dd9b4a74b58f0d0ad8b76a59c694dbc0ab6507aff1579d131f765
 Section: games
 Priority: optional
 Description: Fengus client launcher with automatic updates

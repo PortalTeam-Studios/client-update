@@ -26,11 +26,11 @@ def main():
     repo = a.repo
     dist = a.dist
     files = {
-        'windows': ('game.exe', 'game.exe'),
-        'appimage': ('game.AppImage', 'game.AppImage'),
-        'deb': ('game.deb', 'game.deb'),
-        'rpm': ('game.rpm', 'game.rpm'),
-        'apk': ('game.apk', 'game.apk'),
+        'windows': ('Fengus-Windows-x86-Setup.exe', 'Fengus-Windows-x86-Setup.exe'),
+        'appimage': ('Fengus-Linux-x86_64.AppImage', 'Fengus-Linux-x86_64.AppImage'),
+        'deb': ('Fengus-Debian-Ubuntu-x86_64.deb', 'Fengus-Debian-Ubuntu-x86_64.deb'),
+        'rpm': ('Fengus-Fedora-RHEL-x86_64.rpm', 'Fengus-Fedora-RHEL-x86_64.rpm'),
+        'apk': ('Fengus-Android.apk', 'Fengus-Android.apk'),
     }
     assets = {}
     for key, (fn, _) in files.items():
@@ -64,10 +64,10 @@ def main():
     shutil.copy(os.path.join(repo, 'packaging/linux/fengus-wrapper.sh'), os.path.join(aur, 'fengus-wrapper.sh'))
     shutil.copy(os.path.join(repo, 'packaging/linux/fengus.desktop'), os.path.join(aur, 'fengus.desktop'))
     shutil.copy(os.path.join(repo, 'packaging/linux/icon.png'), os.path.join(aur, 'fengus.png'))
-    apkimg = os.path.join(dist, 'game.AppImage')
+    apkimg = os.path.join(dist, 'Fengus-Linux-x86_64.AppImage')
     wrapper = os.path.join(aur, 'fengus-wrapper.sh')
     pkgsrc = [
-        ('game.AppImage', REL_URL.format(ver=ver) + '/game.AppImage'),
+        ('Fengus-Linux-x86_64.AppImage', REL_URL.format(ver=ver) + '/Fengus-Linux-x86_64.AppImage'),
         ('fengus-wrapper.sh', None),
         ('fengus.desktop', None),
         ('fengus.png', None),
@@ -82,9 +82,9 @@ license=('custom:Proprietary')
 depends=('fuse2')
 provides=('fengus')
 conflicts=('fengus')
-noextract=('game.AppImage')
+noextract=('Fengus-Linux-x86_64.AppImage')
 options=('!strip')
-source=('game.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v${{pkgver}}/game.AppImage'
+source=('Fengus-Linux-x86_64.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v${{pkgver}}/Fengus-Linux-x86_64.AppImage'
         'fengus-wrapper.sh'
         'fengus.desktop'
         'fengus.png')
@@ -94,7 +94,7 @@ sha256sums=('{sha256_file(apkimg)}'
             '{sha256_file(os.path.join(aur, "fengus.png"))}')
 
 package() {{
-  install -Dm755 "$srcdir/game.AppImage" "$pkgdir/opt/fengus/game.AppImage"
+  install -Dm755 "$srcdir/Fengus-Linux-x86_64.AppImage" "$pkgdir/opt/fengus/game.AppImage"
   install -Dm755 "$srcdir/fengus-wrapper.sh" "$pkgdir/usr/bin/fengus"
   install -Dm644 "$srcdir/fengus.desktop" "$pkgdir/usr/share/applications/com.portalteam.fengus.launcher.desktop"
   install -Dm644 "$srcdir/fengus.png" "$pkgdir/usr/share/icons/hicolor/256x256/apps/fengus.png"
@@ -113,8 +113,8 @@ package() {{
 \tconflicts = fengus
 \tdepends = fuse2
 \toptions = !strip
-\tnoextract = game.AppImage
-\tsource = game.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v{ver}/game.AppImage
+\tnoextract = Fengus-Linux-x86_64.AppImage
+\tsource = Fengus-Linux-x86_64.AppImage::https://github.com/PortalTeam-Studios/client-update/releases/download/v{ver}/Fengus-Linux-x86_64.AppImage
 \tsource = fengus-wrapper.sh
 \tsource = fengus.desktop
 \tsource = fengus.png
@@ -143,8 +143,8 @@ pkgname = fengus
     apt = os.path.join(docs, 'apt')
     pooldir = os.path.join(apt, 'pool/main/f/fengus')
     os.makedirs(pooldir, exist_ok=True)
-    deb = os.path.join(dist, 'game.deb')
-    debname = f'game_{ver}_amd64.deb'
+    deb = os.path.join(dist, 'Fengus-Debian-Ubuntu-x86_64.deb')
+    debname = f'fengus_{ver}_amd64.deb'
     shutil.copy(deb, os.path.join(pooldir, debname))
     pkgs = f'''Package: fengus
 Version: {ver}
@@ -182,8 +182,8 @@ Description: Fengus client launcher with automatic updates
     rpmdir = os.path.join(docs, 'rpm')
     os.makedirs(os.path.join(rpmdir, 'x86_64'), exist_ok=True)
     os.makedirs(os.path.join(rpmdir, 'repodata'), exist_ok=True)
-    rpm = os.path.join(dist, 'game.rpm')
-    rpmname = f'game-{ver}-1.x86_64.rpm'
+    rpm = os.path.join(dist, 'Fengus-Fedora-RHEL-x86_64.rpm')
+    rpmname = f'fengus-{ver}-1.x86_64.rpm'
     shutil.copy(rpm, os.path.join(rpmdir, 'x86_64', rpmname))
     rpm_sha = sha256_file(rpm)
     rpm_size = os.path.getsize(rpm)
