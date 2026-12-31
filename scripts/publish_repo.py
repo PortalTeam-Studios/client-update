@@ -134,7 +134,7 @@ pkgname = fengus
     with open(os.path.join(nixdir, 'release.nix'), 'w') as f:
         f.write('{\n')
         f.write(f'  version = "{ver}";\n')
-        f.write(f'  appimageUrl = "{REL_URL.format(ver=ver)}/game.AppImage";\n')
+        f.write(f'  appimageUrl = "{REL_URL.format(ver=ver)}/Fengus-Linux-x86_64.AppImage";\n')
         f.write(f'  appimageHash = "{sri(apkimg)}";\n')
         f.write('}\n')
 

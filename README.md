@@ -76,7 +76,7 @@ DNF/YUM (`/etc/yum.repos.d/fengus.repo`):
 ```
 [fengus]
 name=Fengus
-baseurl=https://raw.githubusercontent.com/PortalTeam-Studios/client-update/refs/heads/main/docs/rpm/$basearch
+baseurl=https://raw.githubusercontent.com/PortalTeam-Studios/client-update/refs/heads/main/docs/rpm
 enabled=1
 gpgcheck=0
 ```
