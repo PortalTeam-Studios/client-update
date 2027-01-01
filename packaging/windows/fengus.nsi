@@ -37,6 +37,27 @@ VIAddVersionKey "ProductVersion" "${VERSION}"
 
 !insertmacro MUI_LANGUAGE "English"
 
+
+Function .onInit
+    Call CheckFengusRunning
+FunctionEnd
+
+Function CheckFengusRunning
+    nsExec::ExecToStack 'cmd /c tasklist /NH | findstr /I /C:"fengus-launcher.exe" /C:"fengus-host.exe" /C:"mcpelauncher-client.exe" /C:"game.exe" >nul'
+    Pop $0
+    Pop $1
+    StrCmp $0 "0" 0 done
+check:
+    MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "Fengus is currently running. Close the game and launcher completely, then click Retry." IDRETRY recheck
+    Abort
+recheck:
+    nsExec::ExecToStack 'cmd /c tasklist /NH | findstr /I /C:"fengus-launcher.exe" /C:"fengus-host.exe" /C:"mcpelauncher-client.exe" /C:"game.exe" >nul'
+    Pop $0
+    Pop $1
+    StrCmp $0 "0" check
+done:
+FunctionEnd
+
 Section "Fengus" SecMain
     SectionIn RO
     SetOutPath "$INSTDIR"
