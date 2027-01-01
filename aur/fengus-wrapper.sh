@@ -1,8 +1,9 @@
 #!/bin/sh
-if [ -x "$HOME/.local/share/fengus/app/game.AppImage" ]; then
+MANAGED="${XDG_DATA_HOME:-$HOME/.local/share}/fengus/app/game.AppImage"
+if [ -x "$MANAGED" ]; then
+  TARGET="$MANAGED"
+elif [ -x "$HOME/.local/share/fengus/app/game.AppImage" ]; then
   TARGET="$HOME/.local/share/fengus/app/game.AppImage"
-elif [ -x "${XDG_DATA_HOME:-$HOME/.local/share}/fengus/app/game.AppImage" ]; then
-  TARGET="${XDG_DATA_HOME:-$HOME/.local/share}/fengus/app/game.AppImage"
 else
   TARGET="/opt/fengus/game.AppImage"
 fi
